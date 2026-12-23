@@ -193,6 +193,13 @@ dialog:not(#papel) .hoja{padding:24px 16px 0 44px}
 dialog:not(#papel) .hoja p{font-size:18px!important;line-height:1.6}
 .pasar{padding:8px 16px 12px 44px}
 }
+/* solo celular: más chico, sin scroll lateral, sin mapa */
+@media(max-width:640px){
+main,dialog{zoom:.9}
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+img,iframe,svg{max-width:100%}
+#yo .mapa{display:none}
+}
 </style>
 <meta property="og:type" content="website">
 <meta property="og:title" content="lewann – por esto vivo">

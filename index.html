@@ -167,6 +167,32 @@ dialog:not(#papel) .hoja p{font-size:var(--letra,19px);line-height:1.45;margin:0
 .mapa.suelta{transition:transform .2s,box-shadow .2s}
 /* posición inicial del mapa en pantallas anchas */
 @media(min-width:900px){#yo.ver{position:relative;min-height:540px}#yo p{max-width:340px}#yo .mapa{position:absolute;float:none;margin:0;left:440px;top:72px}}
+/* celular */
+@media(max-width:640px){
+body{margin:0 3px;font-size:20px;line-height:32px}
+main,main:has(#ep.ver){margin:0;padding:18px 16px 56px 34px}
+main::before{left:24px}
+main::after{left:4px;width:16px;background:radial-gradient(circle,#1f3a36 0 6px,#8a7a55 7px,transparent 8px) 0 12%/16px 16px no-repeat,radial-gradient(circle,#1f3a36 0 6px,#8a7a55 7px,transparent 8px) 0 50%/16px 16px no-repeat,radial-gradient(circle,#1f3a36 0 6px,#8a7a55 7px,transparent 8px) 0 88%/16px 16px no-repeat}
+nav{transform:none;flex-direction:column;align-items:stretch;gap:16px}
+nav span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+nav a{padding:6px 6px;font-size:19px}
+nav button{align-self:flex-end}
+main h1,main:has(#ep.ver) h1{margin:32px 0 8px}
+h2{font-size:30px;line-height:40px;margin:48px 0 20px}
+#yo p,#como p{margin-bottom:32px}
+.duo{gap:56px;margin:40px 0}
+.duo .fila .foto{width:94%;margin-left:3%}
+li,li:nth-child(even),li:nth-child(3n){margin:0 0 16px;width:auto;line-height:30px}
+.garabato{width:24px;height:24px;margin-left:8px}
+.play{left:40px}
+iframe{height:400px}
+#contacto a,#redes a{gap:10px;max-width:100%;overflow-wrap:anywhere;font-size:19px}
+#contacto svg,#redes svg{width:32px;height:32px}
+#papel{padding:40px 16px 24px 42px;height:min(560px,88vh)}
+dialog:not(#papel) .hoja{padding:24px 16px 0 44px}
+dialog:not(#papel) .hoja p{font-size:18px!important;line-height:1.6}
+.pasar{padding:8px 16px 12px 44px}
+}
 </style>
 <meta property="og:type" content="website">
 <meta property="og:title" content="lewann – por esto vivo">
@@ -192,7 +218,7 @@ dialog:not(#papel) .hoja p{font-size:var(--letra,19px);line-height:1.45;margin:0
 <path d="M158 14L144 18L141 20L129 23L124 23L122 25L118 25L114 28L109 29L107 31L107 34L112 55L111 67L100 76L99 79L97 81L95 81L94 83L83 88L76 88L69 91L66 94L66 98L64 101L64 104L62 106L61 117L57 127L56 150L51 150L48 153L47 157L45 158L44 163L39 172L36 184L32 192L34 283L42 284L45 286L50 286L51 288L53 288L56 291L62 291L65 296L74 300L78 304L78 306L82 306L84 311L86 312L86 323L87 327L89 329L94 329L95 330L110 329L114 330L117 333L118 355L117 356L117 362L112 369L112 383L111 384L111 393L109 396L109 406L106 410L106 415L102 421L100 427L97 429L96 432L97 484L100 500L100 519L101 520L101 624L100 625L101 629L105 631L159 631L160 630L166 630L167 631L199 631L200 630L206 630L207 631L208 630L222 630L223 631L224 630L232 630L236 631L237 630L255 630L256 628L256 570L258 564L260 562L297 562L305 560L309 553L309 551L313 547L313 545L325 529L325 527L329 522L330 518L335 513L336 509L341 504L349 489L355 483L356 479L359 476L360 469L364 467L366 461L370 458L371 453L375 450L376 446L380 442L387 430L390 428L391 422L394 421L395 417L400 414L401 408L403 407L404 403L404 384L401 379L398 378L393 373L394 358L392 357L392 352L389 343L385 338L381 327L378 324L375 323L371 319L370 316L367 314L367 308L369 303L369 291L365 279L365 264L372 254L378 249L379 241L382 237L382 234L385 227L385 221L389 211L390 202L394 192L395 182L397 179L397 175L400 170L400 165L402 159L397 154L395 149L391 144L389 144L385 138L380 134L379 130L374 126L374 122L371 120L371 110L369 108L348 117L340 117L339 116L339 114L335 111L333 105L333 94L337 82L334 79L331 79L327 77L320 71L316 64L315 53L308 50L272 48L270 46L265 46L264 45L252 45L249 41L248 33L240 33L239 32L233 35L222 35L221 30L216 25L211 28L204 28L199 20L190 17L175 14L169 14L168 13Z" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
 <ellipse cx="181" cy="228" rx="30" ry="24" fill="none" stroke="#d8261c" stroke-width="4" transform="rotate(-12 181 228)"/><circle cx="181" cy="228" r="8" fill="#d8261c"/>
 <text x="230" y="678" text-anchor="middle" font-size="54" font-weight="700" fill="#d8261c">Córdoba</text></svg></figure>
-  <p data-en="My name is Benjamin Fabbro. I was born in Córdoba Capital in 2010. I started making music at 12; at that age I began listening to trap and I loved it. I learned by watching tutorials on YouTube, and I recorded myself on my own.">Mi nombre es Benjamin Fabbro, nací en Córdoba Capital el 12 de julio de 2010. Empecé a hacer musica a los 12 años, a esa edad empecé a escuchar Trap y me encantaba. Aprendi viendo tutoriales en YouTube, y me grababa yo solo.</p>
+  <p data-en="My name is Benjamin Fabbro. I was born in Córdoba Capital on July 12, 2010. I started making music at 12; at that age I began listening to trap and I loved it. I learned by watching tutorials on YouTube, and I recorded myself on my own.">Mi nombre es Benjamin Fabbro, nací en Córdoba Capital el 12 de julio de 2010. Empecé a hacer musica a los 12 años, a esa edad empecé a escuchar Trap y me encantaba. Aprendi viendo tutoriales en YouTube, y me grababa yo solo.</p>
   <p data-en="Music is where I say what I feel: how I think, and also the times when it's hard for me to trust. I'm not trying to show only one side of me.">La música es donde digo lo que siento: mi forma de pensar y también los momentos en los que me cuesta confiar. No busco mostrar un solo lado de mí.</p>
   
 </section>

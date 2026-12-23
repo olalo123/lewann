@@ -278,6 +278,31 @@ dialog:not(#papel) .pasar{padding-left:40px;padding-right:40px}
 #ep:not(.abierto) .duo .tocar.pista{width:130px;margin:0}
 #ep:not(.abierto) .duo .pista svg{transform:rotate(-28deg);margin:0 0 8px}
 }
+/* mezcla: fanzine, cartón, nubes y web vieja */
+.duo .fila .foto{isolation:isolate}
+.duo .fila{position:relative;isolation:isolate}
+.duo .fila:not(.lista)::before{content:"";position:absolute;z-index:-1;inset:-80px -50px -70px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Cpath fill='%23fffdf5' stroke='%238a7a55' stroke-width='3' d='M60 230C10 230 5 160 55 155C30 100 100 70 130 105C140 40 250 35 265 100C310 65 385 110 345 160C400 170 385 235 335 230Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.duo .tocar.pista{background:#f2d98a;color:#181716;padding:6px 14px 10px 20px;border-radius:3px 9px 4px 8px}
+.duo .tocar.pista svg{stroke:#181716}
+.ventana{border:3px double #3b3a36;background:#e4e2db;padding:6px;box-shadow:4px 5px 0 #0004}
+.ventana::before{content:attr(data-t);display:block;background:#181716;color:#fffdf5;text-align:center;font-size:18px;line-height:28px;margin-bottom:6px}
+.duo .fila.lista{align-items:stretch}
+.fila.lista ol{padding:4px 0}
+.fila.lista li .garabato{width:22px;height:22px}
+.fila.lista li{font-size:18px;line-height:28px;width:auto;margin:0 0 6px;padding:2px 8px;background:#f6f5f0;border:2px solid;border-color:#fff #77756c #77756c #fff;transform:none}
+.player::after{display:none}
+.player.ventana::before{display:block;position:static;width:auto;height:auto;transform:none;background:#181716}
+.player.ventana{position:relative}
+.player .play{position:static}
+#ep #como{margin-top:56px;padding:20px 24px 28px;background:#c49a6c repeating-linear-gradient(90deg,#0000 0 7px,#0000000f 7px 9px);color:#181716;box-shadow:3px 6px 14px #0005;clip-path:polygon(0 1%,18% 0,37% .8%,64% 0,100% .6%,99% 40%,100% 99%,71% 100%,46% 99.2%,22% 100%,0 99%,1% 55%);transform:rotate(-.6deg)}
+#como h2{margin:0 0 20px;color:#181716}
+#como .aviso{color:#8c0f08;background:#fffdf5;padding:6px 10px}
+#videos a{background:#f4ead0;border:2px solid #181716;border-radius:4px;padding:6px 26px;text-decoration:none;color:#181716;display:inline-block;box-shadow:-14px 6px 0 -4px #c9973a,14px 6px 0 -4px #c9973a}
+/* la flecha asoma por fuera de la etiqueta */
+.duo .tocar.pista{margin-top:28px}
+.duo .tocar.pista svg{translate:-10px -20px;margin-bottom:-18px}
+@media(min-width:760px){#ep:not(.abierto) .duo .tocar.pista{margin:0 0 0 8px}#ep:not(.abierto) .duo .tocar.pista svg{translate:-40px -18px}}
+.duo .fila.lista{padding-bottom:20px}
 </style>
 <meta property="og:type" content="website">
 <meta property="og:title" content="lewann – por esto vivo">
@@ -481,6 +506,12 @@ addEventListener('hashchange',()=>{x=y=0;m.style.translate='';m.style.rotate='';
 document.querySelector('.abrir').onclick=function(){
   this.setAttribute('aria-expanded',document.getElementById('ep').classList.toggle('abierto'));
 };
+</script>
+<script>
+(()=>{
+const marco=(sel,t)=>{const e=document.querySelector(sel);e.classList.add('ventana');e.dataset.t=t};
+marco('#ep .fila.lista','♫ temas ♫');marco('#ep .player','▶ reproductor');
+})();
 </script>
 </body>
 </html>
